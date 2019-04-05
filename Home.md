@@ -1,6 +1,6 @@
 ## CakePHP version map
 
-| Queue plugin | CakePHP core | ~PHP |
+| Queue plugin | CakePHP core | PHP min |
 | --- | --- | --- |
 | 2.x |2.x | PHP 5.4 |
 | 3.x |3.x | PHP 5.6 |
