@@ -1,9 +1,17 @@
+## CakePHP version map
+
+| Queue plugin | CakePHP core | ~PHP |
+| --- | --- | --- |
+| 2.x |2.x | PHP 5.4 |
+| 3.x |3.x | PHP 5.6 |
+| 4.x (planned) | 3.x | PHP 5.6 |
+| 5.x (planned) | 4.x | PHP 7.1 |
 
 ## History
 
 ### Recent Improvements
+- Processes are terminated more cleanly, max process count to prevent overloading of server
 - QueuedJobs table instead of QueuedTasks (Tasks are the implementing classes only)
-- json_encode/decode instead of serialize
 - Priority for jobs
 - Transactions on getting a new job if supported from the database
 - Code improvements, stricter typehinting
