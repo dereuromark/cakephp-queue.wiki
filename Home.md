@@ -10,6 +10,10 @@
 ## History
 
 ### Recent Improvements
+- DB only queue for multiserver setup (removed pid file solution and deprecations)
+- Void task run() with clean exception handling incl. stack trace. Interface contracting for run().
+- All configs are now defaulting to sane and secure values. Easier to start with the plugin.
+- Interface contracting also for add() method.
 - Processes are terminated more cleanly, max process count to prevent overloading of server
 - QueuedJobs table instead of QueuedTasks (Tasks are the implementing classes only)
 - Priority for jobs
