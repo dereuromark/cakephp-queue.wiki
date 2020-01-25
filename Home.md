@@ -2,10 +2,10 @@
 
 | Queue plugin | branch | CakePHP core | PHP min |
 | --- | --- | --- | --- |
-| 2.x [EOL] | cake2 | 2.x | PHP 5.4 |
-| 3.x [EOL] | | 3.x | PHP 5.6 |
-| 4.x | master | 3.7+ | PHP 5.6 |
-| 5.x (planned) | cake4 | 4.0+ | PHP 7.2 |
+| 2.x **[EOL]** | [cake2](https://github.com/dereuromark/cakephp-queue/tree/cake2) | 2.x | PHP 5.4 |
+| 3.x **[EOL]** | | 3.x | PHP 5.6 |
+| 4.x | [master](https://github.com/dereuromark/cakephp-queue/tree/master) | 3.7+ | PHP 5.6 |
+| 5.x (planned) | [cake4](https://github.com/dereuromark/cakephp-queue/tree/cake4) | 4.0+ | PHP 7.2 |
 
 ## History
 
