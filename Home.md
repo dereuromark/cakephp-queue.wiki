@@ -6,6 +6,7 @@
 | 3.x **[EOL]** | | 3.x | PHP 5.6 |
 | 4.x | [cake3](https://github.com/dereuromark/cakephp-queue/tree/cake3) | 3.7+ | PHP 5.6 |
 | 5.x | [master](https://github.com/dereuromark/cakephp-queue/tree/master) | 4.0+ | PHP 7.2 |
+| (6.x planned) | commands | 4.2+ | PHP 7.3 |
 
 ## History
 
