@@ -7,6 +7,7 @@
 | 4.x | [cake3](https://github.com/dereuromark/cakephp-queue/tree/cake3) | 3.7+ | PHP 5.6 |
 | 5.x **[EOL]** | [cake4-v5](https://github.com/dereuromark/cakephp-queue/tree/cake4-v5) | 4.0+ | PHP 7.2 |
 | 6.x | [master](https://github.com/dereuromark/cakephp-queue/tree/master) | 4.2+ | PHP 7.3 |
+| 7.x | cake5 | 5.0+ | PHP 8.1 |
 
 ## History
 
